@@ -11,3 +11,5 @@ Python, YAML, and Kubernetes — The Art of Mastering Configuration | by Patrick
 https://itnext.io/python-yaml-and-kubernetes-the-art-of-mastering-configuration-cd60029b3f62
 
 Announcing v0.11.0: Manage database schemas with Kubernetes and Atlas | Atlas | Open-source database schema management tool
+https://atlasgo.io/blog/2023/05/08/atlas-v011-kubernetes-operator
+
